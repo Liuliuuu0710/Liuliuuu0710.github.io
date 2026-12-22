@@ -233,14 +233,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .case-detail-link{display:inline-flex;gap:16px;margin-top:26px;font-size:13px;padding-bottom:4px;border-color:var(--accent);color:var(--accent)}.case h3 a,.film-title a{border-bottom:0}.case h3 a:hover,.film-title a:hover{color:var(--accent)}
 
 .film-body{margin-left:152px}@media(max-width:900px){.film-body{margin-left:0}}</style>
-<link rel="stylesheet" href="home-intro-half-size.css"><script data-entry-boot>(function(){try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('liuliu-entry-image-v2')){document.documentElement.classList.add('intro-pending');setTimeout(function(){document.documentElement.classList.remove('intro-pending','intro-finishing')},3600)}}catch(e){}})();</script><link rel="stylesheet" href="bilingual.css"><script data-portfolio-i18n>(function(){var current=document.documentElement.lang==='en'?'en':'zh';var url=new URL(location.href);var explicit=url.searchParams.get('lang');var selected=current;try{var stored=localStorage.getItem('portfolio-language');selected=explicit==='zh'||explicit==='en'?explicit:stored==='zh'||stored==='en'?stored:current;if(explicit==='zh'||explicit==='en')localStorage.setItem('portfolio-language',explicit)}catch(e){}if(selected!==current){var route=url.pathname;if(route.endsWith('/'))route+='index.html';else if(!/\.html$/.test(route))route+='.html';var target=current==='en'?route.replace(/-en\.html$/,'.html'):route.replace(/\.html$/,'-en.html');url.pathname=target;url.searchParams.set('lang',selected);location.replace(url.href)}document.addEventListener('DOMContentLoaded',function(){var link=document.querySelector('[data-language]');if(link)link.addEventListener('click',function(){try{localStorage.setItem('portfolio-language',link.dataset.language)}catch(e){}})})})();</script><link rel="stylesheet" href="header-wordmark.css"><link rel="stylesheet" href="brand-interactions.css?v=pink"><link rel="stylesheet" href="home-portrait.css"><link rel="stylesheet" href="project-logos.css"><link rel="stylesheet" href="pink-diagrams.css"><link rel="stylesheet" href="cindy-workstreams.css"><link rel="stylesheet" href="portfolio-motion.css"><link rel="stylesheet" href="home-navigation.css?v=3"><link rel="stylesheet" href="free-to-swim.css"></head>
+<link rel="stylesheet" href="home-intro-half-size.css"><script data-entry-boot>(function(){try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('liuliu-entry-image-v2')){document.documentElement.classList.add('intro-pending');setTimeout(function(){document.documentElement.classList.remove('intro-pending','intro-finishing')},3600)}}catch(e){}})();</script><link rel="stylesheet" href="bilingual.css"><script data-portfolio-i18n>(function(){var current=document.documentElement.lang==='en'?'en':'zh';var url=new URL(location.href);var explicit=url.searchParams.get('lang');var selected=current;try{var stored=localStorage.getItem('portfolio-language');selected=explicit==='zh'||explicit==='en'?explicit:stored==='zh'||stored==='en'?stored:current;if(explicit==='zh'||explicit==='en')localStorage.setItem('portfolio-language',explicit)}catch(e){}if(selected!==current){var route=url.pathname;if(route.endsWith('/'))route+='index.html';else if(!/\.html$/.test(route))route+='.html';var target=current==='en'?route.replace(/-en\.html$/,'.html'):route.replace(/\.html$/,'-en.html');url.pathname=target;url.searchParams.set('lang',selected);location.replace(url.href)}document.addEventListener('DOMContentLoaded',function(){var link=document.querySelector('[data-language]');if(link)link.addEventListener('click',function(){try{localStorage.setItem('portfolio-language',link.dataset.language)}catch(e){}})})})();</script><link rel="stylesheet" href="header-wordmark.css"><link rel="stylesheet" href="brand-interactions.css?v=pink"><link rel="stylesheet" href="home-portrait.css"><link rel="stylesheet" href="project-logos.css"><link rel="stylesheet" href="pink-diagrams.css"><link rel="stylesheet" href="cindy-workstreams.css"><link rel="stylesheet" href="portfolio-motion.css"><link rel="stylesheet" href="home-navigation.css?v=3"><link rel="stylesheet" href="free-to-swim.css"><style>
+@media(max-width:800px){.masthead .nav a{padding-inline:10px}.masthead .wrap{gap:10px}}
+@media(max-width:420px){.masthead .nav a{padding-inline:clamp(6px,calc(8vw - 18px),12px);font-size:13px}}
+.craft .section-no{white-space:nowrap;letter-spacing:.15em}
+.sun-feature{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);align-items:center;gap:6%;margin-bottom:32px}
+.sun-feature .film-lead{margin-bottom:0}
+.sun-still{display:block;border:0;border-radius:5px;overflow:hidden}
+.sun-still img{display:block;width:100%;height:auto;aspect-ratio:960/544;transition:transform .5s}
+.sun-still:hover img{transform:scale(1.025)}
+@media(max-width:740px){.sun-feature{grid-template-columns:1fr;gap:26px;margin-bottom:28px}}
+@media(prefers-reduced-motion:reduce){.sun-still:hover img{transform:none}}
+</style></head>
 <body><!-- LIULIU ENTRY START --><div class="entry-loader" role="dialog" aria-modal="true" aria-label="开场动画"><p class="entry-status">欢迎来到 Liuliu 的作品集</p><div class="entry-art" aria-hidden="true"><div class="entry-art-clip"><img src="assets/liuliu-wordmark.jpg" width="1536" height="1024" alt=""></div><span class="entry-caret"></span><span class="entry-status" data-entry-text></span></div><button class="entry-skip" type="button">跳过开场</button></div><!-- LIULIU ENTRY END -->
 <a class="skip" href="#main">跳到正文</a>
 
 <header class="masthead">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Liuliu — Home"><img class="brand-wordmark" src="assets/liuliu-wordmark.svg" alt="{liuliu}" width="130" height="52"></a>
-    <nav class="nav" aria-label="主导航"><a href="#work" aria-current="location">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav class="nav" aria-label="主导航"><a href="#work" aria-current="location">Work</a><a href="#craft">Creations</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     <div class="tools"><a class="lang-switch" href="index-en.html?lang=en" data-language="en" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
       <button class="toggle" id="themeBtn" type="button" aria-label="切换深浅色">AUTO</button>
     </div>
@@ -481,10 +492,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     </svg>
     <div class="wrap">
       <header class="section-head reveal">
-        <div class="section-no">03 — CRAFT</div>
+        <div class="section-no">03 — CREATIONS</div>
         <div>
-          <h2>拍一部片子，和做一个产品是同一件事</h2>
-          <p>都要先定义问题，再决定哪些环节可以交给模型，哪些必须自己盯。</p>
+          <h2>影像创作</h2>
+          <p>从《游离》里的水下梦境，到《我们曾经吃掉太阳》里的一颗无花果。</p>
         </div>
       </header>
       <article class="film-body reveal swim-feature" id="free-to-swim">
@@ -494,9 +505,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <a class="swim-strip" href="free-to-swim.html" aria-label="游离"><img src="assets/swim-38.webp" alt="" width="720" height="1280" loading="lazy"><img src="assets/swim-39.webp" alt="" width="720" height="1280" loading="lazy"><img src="assets/swim-40.webp" alt="" width="720" height="1280" loading="lazy"></a>
       </article>
       <div class="reveal film-body">
-        <h3 class="film-title project-heading"><a href="we-once-ate-the-sun.html"><span class="project-logo-slot" data-project="we-once-ate-the-sun" aria-hidden="true"><img src="assets/we-once-ate-the-sun-icon.png" width="56" height="56" alt="" loading="lazy"></span><span class="project-heading-name">We Once Ate the Sun</span></a></h3>
+        <div class="sun-feature">
+        <div><h3 class="film-title project-heading"><a href="we-once-ate-the-sun.html"><span class="project-logo-slot" data-project="we-once-ate-the-sun" aria-hidden="true"><img src="assets/we-once-ate-the-sun-icon.png" width="56" height="56" alt="" loading="lazy"></span><span class="project-heading-name">We Once Ate the Sun</span></a></h3>
         <div class="film-sub"><span>全英文科幻</span><span>导演 / 编剧 / 剪辑</span><span>3′42″</span><span>2026.11—至今</span></div>
-        <p class="film-lead">6104 年，一位非人类档案员在研究人类的饮食。故事用档案的口吻讲，画面靠参考图、首尾关键帧和逐镜生成拼起来。</p>
+        <p class="film-lead">6104 年，一位非人类档案员在研究人类的饮食。故事用档案的口吻讲，画面靠参考图、首尾关键帧和逐镜生成拼起来。</p></div>
+        <a class="sun-still" href="we-once-ate-the-sun.html" aria-label="查看《我们曾经吃掉太阳》"><img src="assets/we-once-ate-the-sun/home-archivist.webp" alt="档案员俯身围护石面上的无花果和蚂蚁" width="960" height="544" loading="lazy"></a>
+        </div>
         <div class="flow" aria-label="创作流程">
           <div><span>01</span><b>故事开发</b></div>
           <div><span>02</span><b>视觉设定</b></div>
