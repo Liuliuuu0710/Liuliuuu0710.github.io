@@ -244,6 +244,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .sun-still:hover img{transform:scale(1.025)}
 @media(max-width:740px){.sun-feature{grid-template-columns:1fr;gap:26px;margin-bottom:28px}}
 @media(prefers-reduced-motion:reduce){.sun-still:hover img{transform:none}}
+#craft .creation-links{display:flex;align-items:baseline;gap:10px 24px;flex-wrap:wrap;margin-top:18px;font-size:14px}
+.creation-links a{color:var(--accent-text);border-bottom:1px solid var(--accent)}
+#free-to-swim,#landscape{scroll-margin-top:110px}
+#landscape{border-top:1px solid var(--line);padding-top:56px;margin-top:56px}
+#landscape .film-sub{margin:14px 0 20px}
+#landscape .film-lead{max-width:52em;margin:0 0 26px}
+.shore-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border:0}
+.shore-grid figure{margin:0;min-width:0}
+.shore-grid img{display:block;width:100%;height:auto;aspect-ratio:729/566;object-fit:cover;border-radius:4px}
+.shore-grid figcaption{font:12px/1.5 var(--mono);color:var(--muted);margin-top:9px}
+.shore-grid:hover figcaption{color:var(--accent-text)}
+@media(max-width:640px){#landscape,#free-to-swim{scroll-margin-top:144px}#landscape{margin-top:36px;padding-top:36px}.shore-grid{gap:4px}}
 </style></head>
 <body><!-- LIULIU ENTRY START --><div class="entry-loader" role="dialog" aria-modal="true" aria-label="Welcome animation"><p class="entry-status">Welcome to Liuliu’s portfolio</p><div class="entry-art" aria-hidden="true"><div class="entry-art-clip"><img src="assets/liuliu-wordmark.jpg" width="1536" height="1024" alt=""></div><span class="entry-caret"></span><span class="entry-status" data-entry-text></span></div><button class="entry-skip" type="button">Skip intro</button></div><!-- LIULIU ENTRY END -->
 <a class="skip" href="#main">Skip to content</a>
@@ -494,8 +506,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <header class="section-head reveal">
         <div class="section-no">03 — CREATIONS</div>
         <div>
-          <h2>Short films</h2>
-          <p>From the underwater dream of Free to Swim to a single fig in We Once Ate the Sun.</p>
+          <h2>Short films &amp; landscape architecture</h2>
+          <div class="creation-links"><a href="#free-to-swim">Short films ↓</a><a href="#landscape">Landscape architecture ↓</a></div>
         </div>
       </header>
       <article class="film-body reveal swim-feature" id="free-to-swim">
@@ -530,6 +542,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           </div>
         </div>
       </div>
+      <article class="film-body reveal" id="landscape">
+        <h3 class="film-title"><a href="assets/liuliu-yao-landscape-portfolio.pdf" target="_blank" rel="noopener">Landscape Architecture Portfolio</a></h3>
+        <div class="film-sub">22 pages · English · 10.7 MB</div>
+        <p class="film-lead">How does a path change as the tide rises? In San Rafael, a shoreline designed for people and birds evolves over seventy years. The portfolio also includes wetland design, planting studies at Blake Garden and a tree survey at Golden Gate Village.</p>
+        <a class="shore-grid" href="assets/liuliu-yao-landscape-portfolio.pdf" target="_blank" rel="noopener" aria-label="Open portfolio (PDF) ↗">
+          <figure><img src="assets/landscape-shore-0.webp" width="729" height="566" loading="lazy" alt="San Rafael shoreline and bird habitat in 2030"><figcaption>2030</figcaption></figure>
+          <figure><img src="assets/landscape-shore-1.webp" width="730" height="566" loading="lazy" alt="San Rafael shoreline and bird habitat in 2050"><figcaption>2050</figcaption></figure>
+          <figure><img src="assets/landscape-shore-2.webp" width="730" height="566" loading="lazy" alt="San Rafael shoreline and bird habitat in 2100"><figcaption>2100</figcaption></figure>
+        </a>
+        <a class="case-detail-link" href="assets/liuliu-yao-landscape-portfolio.pdf" target="_blank" rel="noopener">Open portfolio (PDF) ↗</a>
+      </article>
     </div>
   </section>
 

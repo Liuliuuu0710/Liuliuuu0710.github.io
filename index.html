@@ -244,6 +244,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .sun-still:hover img{transform:scale(1.025)}
 @media(max-width:740px){.sun-feature{grid-template-columns:1fr;gap:26px;margin-bottom:28px}}
 @media(prefers-reduced-motion:reduce){.sun-still:hover img{transform:none}}
+#craft .creation-links{display:flex;align-items:baseline;gap:10px 24px;flex-wrap:wrap;margin-top:18px;font-size:14px}
+.creation-links a{color:var(--accent-text);border-bottom:1px solid var(--accent)}
+#free-to-swim,#landscape{scroll-margin-top:110px}
+#landscape{border-top:1px solid var(--line);padding-top:56px;margin-top:56px}
+#landscape .film-sub{margin:14px 0 20px}
+#landscape .film-lead{max-width:52em;margin:0 0 26px}
+.shore-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border:0}
+.shore-grid figure{margin:0;min-width:0}
+.shore-grid img{display:block;width:100%;height:auto;aspect-ratio:729/566;object-fit:cover;border-radius:4px}
+.shore-grid figcaption{font:12px/1.5 var(--mono);color:var(--muted);margin-top:9px}
+.shore-grid:hover figcaption{color:var(--accent-text)}
+@media(max-width:640px){#landscape,#free-to-swim{scroll-margin-top:144px}#landscape{margin-top:36px;padding-top:36px}.shore-grid{gap:4px}}
 </style></head>
 <body><!-- LIULIU ENTRY START --><div class="entry-loader" role="dialog" aria-modal="true" aria-label="开场动画"><p class="entry-status">欢迎来到 Liuliu 的作品集</p><div class="entry-art" aria-hidden="true"><div class="entry-art-clip"><img src="assets/liuliu-wordmark.jpg" width="1536" height="1024" alt=""></div><span class="entry-caret"></span><span class="entry-status" data-entry-text></span></div><button class="entry-skip" type="button">跳过开场</button></div><!-- LIULIU ENTRY END -->
 <a class="skip" href="#main">跳到正文</a>
@@ -494,8 +506,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <header class="section-head reveal">
         <div class="section-no">03 — CREATIONS</div>
         <div>
-          <h2>影像创作</h2>
-          <p>从《游离》里的水下梦境，到《我们曾经吃掉太阳》里的一颗无花果。</p>
+          <h2>影像与景观创作</h2>
+          <div class="creation-links"><a href="#free-to-swim">影像创作 ↓</a><a href="#landscape">景观建筑 ↓</a></div>
         </div>
       </header>
       <article class="film-body reveal swim-feature" id="free-to-swim">
@@ -530,6 +542,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           </div>
         </div>
       </div>
+      <article class="film-body reveal" id="landscape">
+        <h3 class="film-title"><a href="assets/liuliu-yao-landscape-portfolio.pdf" target="_blank" rel="noopener">景观建筑作品集</a></h3>
+        <div class="film-sub">22 页 · 英文 · 10.7 MB</div>
+        <p class="film-lead">潮水上涨时，人行步道与水鸟栖息地如何共存？在圣拉斐尔的岸线设计中，我用三幅透视图描绘了七十年间的变化。作品集还收录了湿地设计、布莱克花园的植物配置和金门村的树木调查。</p>
+        <a class="shore-grid" href="assets/liuliu-yao-landscape-portfolio.pdf" target="_blank" rel="noopener" aria-label="打开景观作品集（PDF）↗">
+          <figure><img src="assets/landscape-shore-0.webp" width="729" height="566" loading="lazy" alt="2030 年圣拉斐尔岸线与鸟类栖息地透视图"><figcaption>2030</figcaption></figure>
+          <figure><img src="assets/landscape-shore-1.webp" width="730" height="566" loading="lazy" alt="2050 年圣拉斐尔岸线与鸟类栖息地透视图"><figcaption>2050</figcaption></figure>
+          <figure><img src="assets/landscape-shore-2.webp" width="730" height="566" loading="lazy" alt="2100 年圣拉斐尔岸线与鸟类栖息地透视图"><figcaption>2100</figcaption></figure>
+        </a>
+        <a class="case-detail-link" href="assets/liuliu-yao-landscape-portfolio.pdf" target="_blank" rel="noopener">打开景观作品集（PDF）↗</a>
+      </article>
     </div>
   </section>
 
