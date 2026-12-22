@@ -3,7 +3,9 @@
 .sun-gallery small{display:block;font:11px/1.65 var(--mono);letter-spacing:.07em;color:var(--muted)}
 .sun-gallery h3 small{margin-bottom:8px;color:var(--accent)}
 .film-case .sun-gallery .film-grid{align-items:start}
-.film-case .sun-gallery .film-image-link img{aspect-ratio:auto}
+/* Reserve the full frame before lazy images load so chapter anchors stay put. */
+.film-case .sun-gallery .film-image-link img{aspect-ratio:960/544}
+.film-case .sun-gallery .film-image-link img[width="640"]{aspect-ratio:16/9}
 .film-case .sun-gallery .film-image-link{cursor:zoom-in}
 .sun-viewer{padding:0;border:0;background:#171819;color:white;width:min(1150px,96vw);max-width:96vw;max-height:96dvh}
 .sun-viewer::backdrop{background:#000d}
