@@ -1,0 +1,8 @@
+body[data-case=cindy] .detail-hero{padding-top:clamp(24px,4vw,52px)}
+body[data-case=cindy] .detail-hero h1{font-size:clamp(29px,3.7vw,53px);text-wrap:balance}
+.detail-deck{max-width:54em}.story-sub{margin:36px 0 10px;font-size:1.18em;line-height:1.5;font-weight:600}
+.story-stats{margin:26px 0 34px;display:flex;gap:16px;padding:20px 0;border-block:1px solid var(--line)}
+.story-stats div{flex:1;display:grid;align-content:start;gap:6px}.story-stats b{font:600 clamp(24px,3.1vw,42px)/1.25 var(--sans);letter-spacing:-.04em}.story-stats span{font-size:14px;line-height:1.42;color:var(--muted)}
+.source-fold{border-top:1px solid var(--line);margin:14px 0}.source-fold>summary{cursor:pointer;font-weight:600;padding:18px 0}
+#overview .project-hero-demo{margin:26px 0 0}.detail-section .real-evidence{margin:25px 0}
+@media(max-width:640px){.story-stats{gap:10px}.story-stats span{font-size:12px}.story-sub{font-size:18px}}

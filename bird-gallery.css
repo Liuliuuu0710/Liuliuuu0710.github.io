@@ -1,0 +1,13 @@
+.bird-view{display:grid;grid-template-columns:minmax(210px,39%) minmax(0,1fr);grid-template-rows:auto 1fr auto;grid-template-areas:"photo tabs" "photo copy" "photo tools";align-items:start;gap:24px 5%;margin:28px 0 10px;padding:28px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+.bv-photo{grid-area:photo;width:min(100%,29vh,300px);align-self:center;justify-self:center;touch-action:pan-y pinch-zoom}
+.bv-photo a{cursor:zoom-in}.bv-photo .bird-shot figcaption{text-align:center;margin-top:8px}.bv-photo b{margin:0!important}
+.bv-copy{grid-area:copy;align-self:center}.detail-section .bv-copy h3{font:600 clamp(19px,1.7vw,24px)/1.5 var(--sans);margin:0 0 14px;text-wrap:pretty}.detail-section .bv-copy p{margin:0;font-size:16px;line-height:1.78}
+.bv-tabs{grid-area:tabs;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.bird-view button{border-radius:10px;cursor:pointer;background:transparent;color:var(--fg);border:1px solid var(--line);padding:0 4px;min-height:42px;font:500 14px var(--sans)}
+.bird-view button[aria-pressed=true]{background:#302d29;color:white;border-color:#302d29;box-shadow:inset 0 -3px #ee8b66}
+.bird-view button:hover{border-color:#ed835d}.bv-tools{grid-area:tools;display:flex;align-items:center;gap:12px;font-size:13px;font-variant-numeric:tabular-nums}
+.bv-tools button{min-width:43px;font-size:19px}.bv-tools a{margin-left:auto;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:840px){.bird-view{padding:16px;gap:16px;grid-template-columns:42% minmax(0,1fr)}.bv-tools{gap:6px}.bv-tools button{min-width:36px}.bird-view .bv-tabs button{font-size:12px}}
+@media(max-width:760px){.bird-view{grid-template-columns:1fr;grid-template-areas:"tabs" "photo" "tools" "copy";grid-template-rows:auto auto auto auto;gap:12px;padding:12px;margin-top:14px}.bv-tabs{grid-template-columns:repeat(6,1fr);gap:3px}.bv-photo{width:min(67%,23svh,248px)}.bv-tools{gap:12px}.bv-tools button{min-width:42px}.detail-section .bv-copy h3{font-size:17px;margin-bottom:7px}.detail-section .bv-copy p{font-size:14px;line-height:1.65}.bv-copy{align-self:start}.bv-tabs button{padding:0;min-width:0}html[lang=en] .bv-tabs{grid-template-columns:repeat(3,1fr)}}
+#screens{scroll-margin-top:clamp(28px,8vh,92px)}
+@media(max-width:640px){.case-page .chapter-nav{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;scrollbar-width:none;padding:5px 0;gap:12px}.case-page .chapter-nav a{flex-shrink:0}.case-page .detail-aside{padding-block:8px}#screens{scroll-margin-top:62px}.bv-tabs button{scroll-margin-top:70px}.bv-photo{width:min(67%,22svh,245px)}}
