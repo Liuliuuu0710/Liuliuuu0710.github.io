@@ -259,6 +259,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 #photography .photo-grid{display:grid;grid-template-columns:2fr 1fr 2fr;gap:5px;border:0}
 .photo-grid img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
 .photo-grid img:nth-child(2){aspect-ratio:3/4}
+#architecture{border-top:1px solid var(--line);padding-top:56px;margin-top:56px;scroll-margin-top:110px;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:5%}
+#architecture .film-sub{margin:0 0 14px;line-height:1.6;gap:6px}
+#architecture .film-lead{margin:14px 0 0}
+#architecture .arch-duo{display:grid;grid-template-columns:1.32fr 1fr;gap:5%;align-items:end;border:0}
+.arch-duo img{width:100%;height:auto;display:block;aspect-ratio:3/4}
+.arch-duo img:last-child{margin-bottom:16%}
+@media(max-width:740px){#architecture{grid-template-columns:1fr;gap:24px;scroll-margin-top:144px;padding-top:36px;margin-top:36px}}
 </style></head>
 <body><!-- LIULIU ENTRY START --><div class="entry-loader" role="dialog" aria-modal="true" aria-label="开场动画"><p class="entry-status">欢迎来到 Liuliu 的作品集</p><div class="entry-art" aria-hidden="true"><div class="entry-art-clip"><img src="assets/liuliu-wordmark.jpg" width="1536" height="1024" alt=""></div><span class="entry-caret"></span><span class="entry-status" data-entry-text></span></div><button class="entry-skip" type="button">跳过开场</button></div><!-- LIULIU ENTRY END -->
 <a class="skip" href="#main">跳到正文</a>
@@ -510,7 +517,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="section-no">03 — CREATIONS</div>
         <div>
           <h2>短片、景观与摄影</h2>
-          <div class="creation-links"><a href="#free-to-swim">影像创作 ↓</a><a href="#landscape">景观建筑 ↓</a><a href="#photography">摄影 ↓</a></div>
+          <div class="creation-links"><a href="#free-to-swim">影像创作 ↓</a><a href="#landscape">景观建筑 ↓</a><a href="#architecture">建筑摄影 ↓</a><a href="#photography">摄影 ↓</a></div>
         </div>
       </header>
       <article class="film-body reveal swim-feature" id="free-to-swim">
@@ -555,6 +562,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           <figure><img src="assets/landscape-shore-2.webp" width="730" height="566" loading="lazy" alt="2100 年圣拉斐尔岸线与鸟类栖息地透视图"><figcaption>2100</figcaption></figure>
         </a>
         <a class="case-detail-link" href="assets/liuliu-yao-landscape-portfolio.pdf" target="_blank" rel="noopener">打开景观作品集（PDF）↗</a>
+      </article>
+      <article class="film-body reveal" id="architecture">
+        <div><div class="film-sub">建筑摄影</div>
+        <h3 class="film-title"><a href="under-the-eaves.html">檐下</a></h3>
+        <p class="film-lead">建筑摄影实习（兼职）<br>美国加州山景城 · 10 张精选</p>
+        <a class="case-detail-link" href="under-the-eaves.html">查看建筑摄影集 ↗</a></div>
+        <a class="arch-duo" href="under-the-eaves.html" aria-label="檐下"><img src="assets/under-the-eaves/preview-1.webp" width="580" height="774" loading="lazy" alt="木檐下的长凳与格栅投影"><img src="assets/under-the-eaves/preview-4.webp" width="580" height="774" loading="lazy" alt="天窗在木地板上投下一块长方形的光"></a>
       </article>
       <article class="film-body reveal" id="photography">
         <h3 class="film-title"><a href="assets/liuliu-yao-photography.pdf" target="_blank" rel="noopener">摄影作品集</a></h3>
