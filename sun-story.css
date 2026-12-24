@@ -1,0 +1,17 @@
+.film-case .sun-story .story-note{font:14px/1.7 var(--sans);color:var(--muted);margin:0 0 32px}
+.sun-story .story-beat{display:grid;grid-template-columns:84px minmax(0,1fr);gap:24px;align-items:start;border-top:1px solid var(--line);padding:30px 0}
+.sun-story .story-beat button{border:1px solid var(--line-strong);color:var(--fg);cursor:pointer;background:transparent;padding:10px 0;border-radius:20px;font:13px var(--mono);min-height:40px}
+.story-beat button:before{content:'▶';font-size:10px;margin-right:7px}
+.story-beat button:hover,.story-beat button:focus-visible{background:var(--panel);border-color:var(--accent)}
+.film-case .story-beat h3{margin:2px 0 14px;font:500 clamp(21px,2vw,27px)/1.35 var(--serif)}
+.film-case .story-beat p{margin:0 0 12px;line-height:1.85}
+.film-case .story-beat blockquote{margin:20px 0 6px;padding:2px 0 2px 18px;border-left:2px solid var(--accent);font:400 19px/1.65 var(--serif)}
+.story-beat blockquote span{display:block}
+@media(max-width:640px){
+ .sun-story .story-beat{display:block;padding:24px 0}
+ .story-beat button{width:80px;float:right;margin:0 0 4px 12px}
+ .film-case .story-beat h3{min-height:40px;display:flex;align-items:center}
+ .film-case .story-beat p{clear:both}
+ .film-case .detail-main .detail-section{scroll-margin-top:132px}
+ html[lang=zh-CN] .film-case .detail-main .detail-section{scroll-margin-top:98px}
+}
