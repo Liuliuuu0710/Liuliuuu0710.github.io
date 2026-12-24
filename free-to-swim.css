@@ -29,3 +29,21 @@
 .swim-play:focus-visible{outline:3px solid white;outline-offset:-5px}
 .swim-play[hidden]{display:none}
 @media(max-width:740px){.swim-player{max-width:min(100%,39vh)}}
+
+.swim-voice,.swim-act small,.swim-act span{font:13px/1.6 var(--sans);color:var(--muted)}
+.swim-voice{margin-top:36px}
+.swim-voice+.stills{margin-top:12px}
+#story .stills q{display:block;color:var(--fg);font:400 clamp(17px,1.6vw,22px)/1.65 var(--serif);margin:10px 14px 0 0;quotes:"“" "”"}
+#script{border-top:1px solid var(--line)}
+#script>.swim-meta{max-width:80ch;margin-bottom:38px}
+.swim-act{display:grid;grid-template-columns:32% 1fr;gap:6%;padding:34px 0;border-top:1px solid var(--line)}
+.swim-act span{font-family:var(--mono);letter-spacing:.09em}
+.swim-act span:before{content:"";display:inline-block;width:32px;height:1px;background:#d55256;vertical-align:middle;margin-right:12px}
+.swim-act h3{margin:10px 0 0}
+.swim-act p{max-width:60ch;margin:10px 0 0}
+@media(max-width:740px){
+ .swim-act{grid-template-columns:1fr;gap:14px;padding:24px 0}
+ .swim-act h3{margin-top:5px;font-size:23px}
+ #story .stills q{font-size:14px;line-height:1.6;margin-right:2px}
+ #script>.swim-meta{margin-bottom:24px}
+}
