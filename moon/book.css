@@ -20,3 +20,9 @@
 #swim-full img{display:block}
 @media(max-width:740px){.moon-intro{display:block;padding:24px 0}.moon-intro h1{font-size:42px}.moon-chapters{display:grid;grid-template-columns:1fr 1fr;gap:8px}.moon-chapters button{text-align:left}.moon-chapters #note{grid-column:1/-1;margin:0}#watch span:before{width:35px;height:35px;line-height:35px}#watch span{gap:8px;font-size:11px}.swim-book h1 small{font-size:16px}}
 html{scroll-behavior:auto}
+#ode h2{margin-bottom:12px}
+#ode>.swim-meta{display:block;margin-bottom:30px}
+#ode .ode-pair{display:grid;grid-template-columns:1fr 1fr;gap:6%;border-top:1px solid var(--line);padding:25px 0}
+#ode p{margin:0;max-width:none;font:400 18px/2.05 "Songti SC","Noto Serif SC",STSong,serif;letter-spacing:.025em;line-break:strict}
+#ode p[lang=en]{font:400 18px/1.65 Georgia,serif;letter-spacing:normal}
+@media(max-width:800px){#ode .ode-pair{grid-template-columns:1fr;gap:12px;padding:20px 0}#ode p,#ode p[lang=en]{font-size:17px}}
