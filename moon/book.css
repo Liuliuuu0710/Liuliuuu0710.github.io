@@ -20,9 +20,7 @@
 #swim-full img{display:block}
 @media(max-width:740px){.moon-intro{display:block;padding:24px 0}.moon-intro h1{font-size:42px}.moon-chapters{display:grid;grid-template-columns:1fr 1fr;gap:8px}.moon-chapters button{text-align:left}.moon-chapters #note{grid-column:1/-1;margin:0}#watch span:before{width:35px;height:35px;line-height:35px}#watch span{gap:8px;font-size:11px}.swim-book h1 small{font-size:16px}}
 html{scroll-behavior:auto}
-#ode{border-top:1px solid var(--line);padding:23px 0 32px}
-#ode .ode-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
-#ode .ode-head a{font:500 14px/1.5 var(--sans);color:var(--fg);text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+#ode{border-top:1px solid var(--line);padding:42px 0 18px}
 #ode h2{font-size:clamp(25px,2.4vw,32px);margin:16px 0 6px}
 #ode>.swim-meta{margin-bottom:22px}
 #ode .ode-pair{display:grid;grid-template-columns:42fr 52fr;gap:6%;border-top:1px solid var(--line);padding:16px 0;scroll-margin-top:12px}
