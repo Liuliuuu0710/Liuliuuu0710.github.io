@@ -1,0 +1,22 @@
+.moon-intro{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:end;padding:56px 0 32px}
+.moon-intro h1{font:400 clamp(45px,5.6vw,84px)/1.08 var(--serif);letter-spacing:-.04em;margin:16px 0 0}
+.moon-intro p:last-child{margin-bottom:0}
+.moon-screen{position:relative;isolation:isolate;background:#07071a;border-radius:6px;overflow:hidden}
+.moon-screen video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+#watch{position:absolute;inset:0;cursor:pointer;width:100%;background:linear-gradient(transparent 65%,#02041275);border:0;color:white;text-align:left;padding:0}
+#watch span{position:absolute;left:4%;bottom:7%;display:flex;align-items:center;gap:14px;font:500 13px var(--sans);letter-spacing:.08em}
+#watch span:before{content:'▶';text-align:center;line-height:51px;width:51px;height:51px;background:#0a143b55;border:1px solid #fffd;border-radius:100%}
+#watch:hover span:before{background:#ffffff42}
+#note{margin-left:auto}
+.moon-chapters{display:flex;flex-wrap:wrap;gap:8px 24px;padding:16px 0 24px;align-items:center;font:13px var(--sans);color:var(--muted)}
+.moon-chapters button{padding:3px 0;color:var(--fg);font:inherit;background:none;border:0;cursor:pointer}
+.moon-chapters button:hover{text-decoration:underline}
+.moon-chapters time{font:12px var(--mono);color:var(--muted);margin-right:8px}
+.swim-grid img{display:block;aspect-ratio:16/9;object-fit:cover}
+.swim-book section+section{border-top:1px solid var(--line)}
+.swim-book h3{margin-top:32px}
+.swim-book .swim-act h3{margin:10px 0}
+.swim-grid+.swim-act{margin-top:45px}
+#swim-full img{display:block}
+@media(max-width:740px){.moon-intro{display:block;padding:24px 0}.moon-intro h1{font-size:42px}.moon-chapters{display:grid;grid-template-columns:1fr 1fr;gap:8px}.moon-chapters button{text-align:left}.moon-chapters #note{grid-column:1/-1;margin:0}#watch span:before{width:35px;height:35px;line-height:35px}#watch span{gap:8px;font-size:11px}.swim-book h1 small{font-size:16px}}
+html{scroll-behavior:auto}
